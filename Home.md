@@ -13,3 +13,35 @@ As you can see, I don't have to hit the right keys: everything left of middle C 
 ## For Windows
 [Download for Windows](https://github.com/saintmatthieu/Orchestrion/releases/download/v0.0.4/Install.Orchestrion.exe)
 
+This will download an installer like this one:
+
+<img width="659" height="41" alt="image" src="https://github.com/user-attachments/assets/aee622b3-9f63-419d-8369-88c1afa4c1fa" />
+
+When double-clicking it, you will probably run into this window:
+
+<img width="333" height="312" alt="image" src="https://github.com/user-attachments/assets/f0051ae7-a8a2-47bf-aeb6-161407000bb0" />
+<br/>
+<br/>
+
+**Why Windows might warn you**
+
+When you first run the installer, Windows may show a message saying “Windows protected your PC”.
+Don’t worry — this doesn’t mean the app is harmful. It just means it’s new and Microsoft’s system hasn’t seen it often enough to “trust” it yet.
+
+**Why you can trust it:**
+
+* The software is 100% open source (GPL-3). You can see the exact code [here](https://github.com/saintmatthieu/orchestrion).
+* The application is built directly from that code, and then packaged with [NSIS](https://nsis.sourceforge.io/Main_Page).
+
+**How to run it:**
+
+1. When the warning appears, click More info.
+2. Click Run anyway.
+
+After enough people install and use it, this warning will go away automatically. Thank you for your trust. Please do not hesitate to contact me for more info. I'm a real person :)
+
+# About me
+I'm Matthieu Hodgkinson, software developer currently working on the [Audacity](https://github.com/audacity/audacity) open-source project.
+
+* [Me on Github](https://github.com/saintmatthieu)
+* Email: saintmatthieu@mailbox.org
