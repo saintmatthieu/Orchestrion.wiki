@@ -2,8 +2,10 @@
 Orchestrion is a way to perform music you'd never have the skills to perform otherwise. Here is a short demo video:
 
 <a href="https://www.youtube.com/watch?v=taKLrvdsze8" target="_blank" style="position:relative; display:inline-block;">
-  <img src="http://img.youtube.com/vi/taKLrvdsze8/0.jpg" alt="Video Thumbnail" style="position:relative"/>
+  <img src="https://github.com/user-attachments/assets/c1caac1b-8cb2-4bfb-9a17-68c0b611ff15" alt="Video Thumbnail" style="position:relative;"/>
 </a>
+<br/>
+<br/>
 
 As you can see, I don't have to hit the right keys: everything left of middle C plays the left hand, and everything to the right, the right hand.
 "All" you have to do is to play the rhythm and the nuances correctly. It still is challenging (or it'd be boring) but it lowers the bar to some reachable level. Try it ! If you don't have a MIDI keyboard, you can use the computer keyboard modus. It's not as usable that way but it can be a start.
