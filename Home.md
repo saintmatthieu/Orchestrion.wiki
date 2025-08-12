@@ -19,9 +19,9 @@ As you can see, I don't have to hit the right keys: everything left of middle C 
 
 This will download an installer like this one:
 
-<img width="659" height="41" alt="image" src="https://github.com/user-attachments/assets/aee622b3-9f63-419d-8369-88c1afa4c1fa" />
+<img width="758" height="37" alt="Installer" src="https://github.com/user-attachments/assets/deab4493-631c-4d9f-be82-b788d20d8f61" />
 
-When you open it, you will probably a security warning. Here is how to get past:
+When you open it, you will probably face this blue security warning. Here is how to get past it:
 
 <img width="333" height="311" alt="Windows protected your PC - More info" src="https://github.com/user-attachments/assets/ed3a248c-ff7f-4283-a516-79359ea4f445" />
 
