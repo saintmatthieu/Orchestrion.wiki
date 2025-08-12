@@ -21,29 +21,22 @@ This will download an installer like this one:
 
 <img width="659" height="41" alt="image" src="https://github.com/user-attachments/assets/aee622b3-9f63-419d-8369-88c1afa4c1fa" />
 
-Double-click it and follow the instructions. After that, you will find Orchestrion in your Start menu and on your desktop.
+When you open it, you will probably a security warning. Here is how to get past:
 
-### About the security warning
+<img width="333" height="311" alt="Windows protected your PC - More info" src="https://github.com/user-attachments/assets/ed3a248c-ff7f-4283-a516-79359ea4f445" />
 
-When you first run the installer, Windows may show a message saying “Windows protected your PC”.
-
-<img width="333" height="312" alt="image" src="https://github.com/user-attachments/assets/f0051ae7-a8a2-47bf-aeb6-161407000bb0" style="position:relative;">
+<img width="333" height="311" alt="Windows protected your PC - Run anyway" src="https://github.com/user-attachments/assets/20879bc7-9d3f-40a7-bca6-ba07bf11385e" />
 <br/>
 <br/>
 
 **Why Windows might warn you**
 
-Don’t worry — this doesn’t mean the app is harmful. It just means it’s new and Microsoft’s system hasn’t seen it often enough to “trust” it yet.
+This warning doesn't mean the app is harmful. It just means it’s new and Microsoft’s system hasn’t seen it often enough to “trust” it yet.
 
 **Why you can trust it:**
 
 * The software is 100% open source (GPL-3). You can see the exact code [here](https://github.com/saintmatthieu/orchestrion).
 * The application is built directly from that code, and then packaged with [NSIS](https://nsis.sourceforge.io/Main_Page).
-
-**How to run it:**
-
-1. When the warning appears, click More info.
-2. Click Run anyway.
 
 After enough people install and use it, this warning will go away automatically. Thank you for your trust. Please do not hesitate to contact me for more info. I'm a real person :)
 
