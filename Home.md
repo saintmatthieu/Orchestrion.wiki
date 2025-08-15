@@ -12,10 +12,10 @@ As you can see, I don't have to hit the right keys: everything left of middle C 
 
 # Download Orchestrion
 ## For Mac
-[Download for Mac](https://github.com/saintmatthieu/Orchestrion/releases/download/v0.0.4/Orchestrion.dmg)
+[Download for Mac](https://github.com/saintmatthieu/Orchestrion/releases/download/v0.0.5/Orchestrion.installer.for.Mac.dmg)
 
 ## For Windows
-[Download for Windows](https://github.com/saintmatthieu/Orchestrion/releases/download/v0.0.4/Install.Orchestrion.exe)
+[Download for Windows](https://github.com/saintmatthieu/Orchestrion/releases/download/v0.0.5/Orchestrion.installer.for.Windows.exe)
 
 This will download an installer like this one:
 
